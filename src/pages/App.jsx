@@ -5,8 +5,8 @@ function App() {
     <>
       <nav className="navbar">
         <div className="logo">
-          🌶️ Gauri Arya
-          <span>Departmental Store</span>
+          🌶️ The Flavour Jar
+          <span>Chutney</span>
         </div>
 
         <a
